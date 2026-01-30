@@ -1,0 +1,29 @@
+{
+    "name": "chainfund-backend",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "db:migrate": "tsx src/db/migrate.ts",
+        "db:seed": "tsx src/db/seed.ts",
+        "db:init": "tsx src/db/migrate.ts && tsx src/db/seed.ts"
+    },
+    "dependencies": {
+        "@hono/node-server": "^1.13.0",
+        "@privy-io/node": "^0.7.0",
+        "dotenv": "^16.4.0",
+        "hono": "^4.6.0",
+        "pg": "^8.13.0",
+        "viem": "^2.45.0",
+        "zod": "^3.24.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.10.0",
+        "@types/pg": "^8.11.0",
+        "tsx": "^4.19.0",
+        "typescript": "^5.6.0"
+    },
+    "packageManager": "pnpm@10.24.0+sha512.01ff8ae71b4419903b65c60fb2dc9d34cf8bb6e06d03bde112ef38f7a34d6904c424ba66bea5cdcf12890230bf39f9580473140ed9c946fef328b6e5238a345a"
+}
